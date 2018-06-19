@@ -7,3 +7,6 @@ One of the most important things for an organization is the protection of their 
 **Resources on Internet Security**
 
 [Internet security on Wikipedia](https://en.wikipedia.org/wiki/Internet_security)
+
+
+[Internet security for phones and devices](https://simple.wikipedia.org/wiki/Norton_Internet_Security)
